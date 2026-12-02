@@ -1,6 +1,6 @@
-# Chem274B Random Forests - Neuronal Cells Dendrite Type Classification
+# Random Forests - Neuronal Cells Dendrite Type Classification
 
-Random Forest implementation for classifying the dendrite type of neuronal cells from the [Allen Cell Types Database](https://brain-map.org/support/documentation/cell-types-database-api).
+Random Forest implementation for classifying the dendrite type of mouse neurons based on their morphological features from the [Allen Cell Types Database](https://brain-map.org/support/documentation/cell-types-database-api).
 
 ## Overview
 This repository contains one Jupyter notebook, Random_Forest_Dendrite_Type_Classification.ipynb, which
