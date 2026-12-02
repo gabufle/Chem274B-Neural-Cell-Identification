@@ -1,8 +1,8 @@
-# Chem274B-Neural-Cell-Identification
+# Chem274B Random Forests - Neuronal Cells Dendrite Type Classification
 
-Classifying the dendrite type of mouse neurons from their 3D morphology using a the random forest algorithm.
+Random Forest implementation for classifying the dendrite type of neuronal cells from the [Allen Cell Types Database](https://brain-map.org/support/documentation/cell-types-database-api).
 
-### Overview
+## Overview
 This repository contains one Jupyter notebook, Random_Forest_Dendrite_Type_Classification.ipynb, which
 1. Downloads cell metadata and morphology geatures from the Allen Cell Types Database using the AllenSDK.
 2. Keeps the 510 mouse neurons that have both a dendrite-type label and a 3D morphologicla reconstruction.
@@ -40,14 +40,15 @@ Time Complexity: 2,179,960 vs 4,511,964
 Space Complexity: 117300 bytes vs 251900 bytes
 Time and space complexity both cut by more than 50%
 
+## Usage
 
+To install dependencies for running the notebook, please create your environment with:
 
-Create environment:
 ```
 conda env create -f environment.yml
 ```
 
-Activate environment:
+And to activate the environment:
 ```
 conda activate allensdk
 ```
